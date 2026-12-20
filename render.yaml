@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: fitness-agent-staging-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    autoDeployTrigger: "off"
+    envVars:
+      - key: FITNESS_DEPLOYMENT
+        value: production
+      - key: FITNESS_AUTH_MODE
+        value: owner
+      - key: FITNESS_ENABLE_CLOUD_MODELS
+        value: "0"
+      - key: FITNESS_BACKEND_HOST
+        sync: false
+      - key: FITNESS_PROXY_SECRET
+        sync: false
+      - key: FITNESS_DATABASE_URL
+        sync: false
+      - key: USDA_API_KEY
+        sync: false
