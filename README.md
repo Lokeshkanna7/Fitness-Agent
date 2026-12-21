@@ -1,4 +1,4 @@
-# Form — AI Fitness Agent
+# AI Fitness Agent
 
 **A local-first, privacy-conscious fitness workspace with an optional AI coach.**
 
