@@ -4,7 +4,7 @@
 
 Form brings nutrition logging, workouts, weight and activity tracking, progress charts, and a conversational coach into one application. It started as a Python/Streamlit prototype and evolved into a responsive Next.js progressive web app backed by FastAPI and PostgreSQL.
 
-> **Project status:** Private single-owner pilot (Phase 10B). Local workflows and hosted staging have been exercised. The cloud migration utility has been tested against disposable PostgreSQL databases; personal-data cutover requires separate verification. Public registration, multi-user hosting, wearable sync, reminders and offline logging are not implemented. Run your own local instance; there is no shared public demo account yet.
+> **Project status:** Private single-owner pilot. Local workflows and hosted staging have been exercised. The cloud migration utility has been tested against disposable PostgreSQL databases; personal-data cutover requires separate verification. Public registration, multi-user hosting, wearable sync, reminders and offline logging are not implemented. Run your own local instance; there is no shared public demo account yet.
 
 ## Features
 
